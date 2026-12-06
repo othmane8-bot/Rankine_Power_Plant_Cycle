@@ -1,0 +1,4 @@
+CoolProp>=6.4
+numpy
+pandas
+matplotlib
